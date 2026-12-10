@@ -1,0 +1,4 @@
+# Explicitly identify the project's source-code language for GitHub Linguist.
+*.py linguist-language=Python
+*.ipynb linguist-language=Jupyter Notebook
+*.md linguist-language=Markdown
