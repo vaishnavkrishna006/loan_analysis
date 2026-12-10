@@ -153,6 +153,28 @@ This EDA identifies patterns in credit scores, requested loan amounts, loan perf
 - Matplotlib
 - Jupyter Notebook
 
+
+## Source code
+
+- **[loan_analysis.py](loan_analysis.py)** — main Python script for loading the workbook, checking missing values and duplicates, analyzing credit scores, application patterns, loan performance, payment preferences, loan purpose, approved amounts and correlations. It also saves charts to `loan_analysis_outputs/`.
+
+### Run the analysis
+
+1. Download `loan_analysis.py` and place it in the same folder as `AssessmentDataScientist.xlsx`.
+2. Install the required packages:
+
+   ```bash
+   pip install pandas numpy matplotlib openpyxl
+   ```
+
+3. Run:
+
+   ```bash
+   python loan_analysis.py
+   ```
+
+The script prints the analysis results and saves three charts in the `loan_analysis_outputs` folder. The original workbook is intentionally not committed because it contains sensitive-style customer and banking fields.
+
 ## Repository
 
 This README is the single, GitHub-rendered project report, including the analysis questions, key outputs and remarks.
