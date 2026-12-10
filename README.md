@@ -156,6 +156,7 @@ This EDA identifies patterns in credit scores, requested loan amounts, loan perf
 
 ## Source code
 
+- **[loan_analysis.ipynb](loan_analysis.ipynb)** — interactive Jupyter Notebook containing the step-by-step analysis, business questions, data cleaning, calculations and visualizations. Open it in GitHub to view the notebook, or run it in Jupyter.
 - **[loan_analysis.py](loan_analysis.py)** — main Python script for loading the workbook, checking missing values and duplicates, analyzing credit scores, application patterns, loan performance, payment preferences, loan purpose, approved amounts and correlations. It also saves charts to `loan_analysis_outputs/`.
 
 ### Run the analysis
